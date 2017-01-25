@@ -1,3 +1,0 @@
-# Welcome to the ASE-Lab-Assignments wiki!
-
-######Hello, world
