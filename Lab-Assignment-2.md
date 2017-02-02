@@ -29,7 +29,7 @@ Lab Assignment 2
 ![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/AutoComp2.png)
 
 ### Directions between the cities
-![](httsps://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/2%20locations%20directions.PNG)
+![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/2%20locations%20directions.PNG)
 
 ###Weather for the entered cities
 ![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/2%20locations%20with%20weather.PNG)
