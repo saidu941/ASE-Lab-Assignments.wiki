@@ -1,14 +1,14 @@
 ## Wireframes
 
-###index page
+### index page
 ![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/index_page.jpg)
 
-###home page
+### home page
 ![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/homepage.png)
 
 ----------------------------------------------------------------------------------------------------------------------
 
-##Screenshots
+## Screenshots
 
-###homepage
+### homepage
 ![](https://github.com/saidu941/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/homepage_ss.PNG)
